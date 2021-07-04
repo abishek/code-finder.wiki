@@ -1,3 +1,5 @@
+The original article is here: https://towardsdatascience.com/semantic-code-search-3cd6d244a39c
+
 ## Basic Idea
 
 Construct a Shared Vector Space for this search:
