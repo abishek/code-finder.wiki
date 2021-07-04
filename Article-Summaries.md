@@ -1,1 +1,1 @@
-- [[Summary]] of [How To Create A Natural Language Semantic Search For Arbitrary Objects With Deep Learning](https://towardsdatascience.com/semantic-code-search-3cd6d244a39c)
+- [[How To Create A Natural Language Semantic Search For Arbitrary Objects With Deep Learning]]
